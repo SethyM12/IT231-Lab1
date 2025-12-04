@@ -9,5 +9,12 @@ public static class Program
         
         Console.Write("Enter another number: ");
         int number2 = int.Parse(Console.ReadLine()!);
+        
+        DoMath(number, number2);
+    }
+
+    public static void DoMath(int number1, int number2)
+    {
+        Console.WriteLine(number1 + number2);
     }
 }
