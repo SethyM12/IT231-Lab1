@@ -12,9 +12,10 @@ public static class Program
         
         DoMath(number, number2);
     }
-
+    
     public static void DoMath(int number1, int number2)
     {
         Console.WriteLine(number1 + number2);
+        Console.WriteLine(number1 * number2);
     }
 }
