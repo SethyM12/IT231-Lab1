@@ -1,9 +1,13 @@
 ﻿namespace LabCode;
 
-class Program
+public static class Program
 {
-    static void Main(string[] args)
+    public static void Main()
     {
-        Console.WriteLine("Hello, World!");
+        Console.Write("Enter a number: ");
+        int number = int.Parse(Console.ReadLine()!);
+        
+        Console.Write("Enter another number: ");
+        int number2 = int.Parse(Console.ReadLine()!);
     }
 }
